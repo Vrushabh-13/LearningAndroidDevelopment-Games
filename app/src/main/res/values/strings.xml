@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Games</string>
+    <string name="game_name">Game Name</string>
+    <string name="recommended_for_you">Recommended for you</string>
+    <string name="more">More</string>
+    <string name="search_games">Search games...</string>
+    <string name="enter_image_url">Enter Image URL</string>
+    <string name="check">Check</string>
+    <string name="game_type">Game Type</string>
+    <string name="save_changes">save changes</string>
+    <string name="_0_0">0.0</string>
+</resources>
