@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "134838368187",
+    "project_id": "pushnotificationapp-9d08b",
+    "storage_bucket": "pushnotificationapp-9d08b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:134838368187:android:22dfc5664989a39e82369e",
+        "android_client_info": {
+          "package_name": "com.example.games"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd_rwdFphzCSemvrlBrjbJR_u8Qm3El94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:134838368187:android:5ea7a94d05c6ff1782369e",
+        "android_client_info": {
+          "package_name": "com.example.pushnotification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd_rwdFphzCSemvrlBrjbJR_u8Qm3El94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

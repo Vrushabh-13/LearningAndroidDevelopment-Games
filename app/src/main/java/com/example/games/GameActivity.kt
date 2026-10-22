@@ -1,5 +1,6 @@
 package com.example.games
 
+import android.annotation.SuppressLint
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
@@ -27,6 +28,10 @@ import androidx.core.content.ContextCompat
 import com.example.games.utils.GlideUtils.loadImageWithValidation
 import com.example.games.utils.ToastUtils
 import kotlin.toString
+import com.google.firebase.messaging.FirebaseMessaging
+
+
+
 
 
 class GameActivity : AppCompatActivity() {
@@ -34,6 +39,7 @@ class GameActivity : AppCompatActivity() {
     var categoryList: ArrayList<Category> = arrayListOf()
     var categoryListOG: ArrayList<Category> = arrayListOf()
     lateinit var categoryAdapter: CategoryAdapter
+
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -43,6 +49,17 @@ class GameActivity : AppCompatActivity() {
         categoryListOG.addAll(categoryList)
         setUpRecycle()
         listener()
+
+        FirebaseMessaging.getInstance().token
+            .addOnCompleteListener { task ->
+                if (!task.isSuccessful) {
+                    Log.e("FCM", "Fetching FCM token failed", task.exception)
+                    return@addOnCompleteListener
+                }
+
+                val token = task.result
+                Log.d("FCM_TOKEN", token)
+            }
     }
 
     private fun setUpRecycle() {
@@ -358,6 +375,7 @@ class GameActivity : AppCompatActivity() {
         dialog.show()
     }
 
+    @SuppressLint("ResourceAsColor")
     fun showGameDetailBottomSheet(game: Game, categoryName: String) {
         val dialog = com.google.android.material.bottomsheet.BottomSheetDialog(this)
         val binding = BottomSheetGameDetailBinding.inflate(layoutInflater)
